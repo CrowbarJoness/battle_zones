@@ -1,0 +1,35 @@
+{
+  "easy/ippo_easy": {
+    "setting": "easy",
+    "episodes": 20.0,
+    "win": 1.0,
+    "draw": 0.0,
+    "loss": 0.0,
+    "kill_pct": 100.0,
+    "death_pct": 0.06172839506172839,
+    "kd_ratio": 1620.0,
+    "mean_len": 48.95
+  },
+  "hard/ippo_hard": {
+    "setting": "hard",
+    "episodes": 20.0,
+    "win": 1.0,
+    "draw": 0.0,
+    "loss": 0.0,
+    "kill_pct": 99.93827160493827,
+    "death_pct": 1.4197530864197532,
+    "kd_ratio": 70.3913043478261,
+    "mean_len": 113.75
+  },
+  "hard/ippo_easy (transfer)": {
+    "setting": "hard",
+    "episodes": 20.0,
+    "win": 1.0,
+    "draw": 0.0,
+    "loss": 0.0,
+    "kill_pct": 100.0,
+    "death_pct": 0.30864197530864196,
+    "kd_ratio": 324.0,
+    "mean_len": 118.8
+  }
+}
